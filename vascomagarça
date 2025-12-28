@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vasco Magarça</title>
+
+  <style>
+    body {
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      color:#fff;
+      background: url('sao-januario.jpg') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    body::before {
+      content:"";
+      position:fixed;
+      inset:0;
+      background:rgba(0,0,0,0.75);
+      z-index:-1;
+    }
+
+    header {
+      text-align:center;
+      padding:50px 20px;
+      background: radial-gradient(circle at top, rgba(0,0,0,.6), rgba(0,0,0,.95));
+    }
+
+    header img {
+      width:180px;
+      margin-bottom:20px;
+    }
+
+    header h1 {
+      font-size:42px;
+      letter-spacing:2px;
+      margin:10px 0;
+    }
+
+    header p {
+      color:#ccc;
+      font-size:18px;
+    }
+
+    nav {
+      background:#000;
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      padding:15px;
+      border-top:2px solid #cfae70;
+      border-bottom:2px solid #cfae70;
+      flex-wrap:wrap;
+    }
+
+    nav a {
+      color:#fff;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    nav a:hover {
+      color:#cfae70;
+    }
+
+    section {
+      max-width:1100px;
+      margin:auto;
+      padding:70px 20px;
+    }
+
+    h2 {
+      text-align:center;
+      color:#cfae70;
+      font-size:32px;
+      margin-bottom:30px;
+    }
+
+    .menu-item {
+      display:flex;
+      justify-content:space-between;
+      border-bottom:1px dashed #444;
+      padding:12px 0;
+      font-size:18px;
+    }
+
+    .cards {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card {
+      background:rgba(0,0,0,.8);
+      padding:25px;
+      border-radius:12px;
+      text-align:center;
+      border:1px solid #333;
+    }
+
+    .gallery {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+    }
+
+    .gallery div {
+      height:200px;
+      background:url('torcida.jpg') center/cover no-repeat;
+      border-radius:10px;
+      border:2px solid #cfae70;
+    }
+
+    footer {
+      background:#000;
+      text-align:center;
+      padding:35px;
+      border-top:2px solid #cfae70;
+      color:#aaa;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png" alt="Vasco Magarça">
+  <h1>VASCO MAGARÇA</h1>
+  <p>Bar da Torcida • Clima de São Januário • Zona Oeste RJ</p>
+</header>
+
+<nav>
+  <a href="#sobre">Sobre</a>
+  <a href="#cardapio">Cardápio</a>
+  <a href="#loja">Loja</a>
+  <a href="#galeria">Galeria</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<section id="sobre">
+  <h2>Sobre o Bar</h2>
+  <p style="text-align:center;color:#ccc;max-width:800px;margin:auto;">
+    Bar temático do Vasco Magarça, ponto oficial da torcida em dia de jogo,
+    com transmissão ao vivo, cerveja gelada e clima de arquibancada.
+  </p>
+</section>
+
+<section id="cardapio">
+  <h2>Cardápio</h2>
+  <div class="menu-item"><span>Chopp Gelado</span><strong>R$ 10</strong></div>
+  <div class="menu-item"><span>Hambúrguer do Gigante</span><strong>R$ 25</strong></div>
+  <div class="menu-item"><span>Porção Dia de Jogo</span><strong>R$ 35</strong></div>
+</section>
+
+<section id="loja">
+  <h2>Loja Vasco</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Boné Vasco</h3>
+      <p>Modelos exclusivos</p>
+    </div>
+    <div class="card">
+      <h3>Kit Dia de Jogo</h3>
+      <p>Copo + boné + camisa</p>
+    </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <h2>Galeria da Torcida</h2>
+  <div class="gallery">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+</section>
+
+<section id="contato">
+  <h2>Contato</h2>
+  <p style="text-align:center;color:#ccc;">
+    Magarça – Guaratiba • WhatsApp • Instagram
+  </p>
+</section>
+
+<footer>
+  <p>© Vasco Magarça – Zona Oeste RJ</p>
+</footer>
+
+</body>
+</html>
+
